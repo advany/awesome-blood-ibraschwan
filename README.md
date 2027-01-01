@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 449 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 450 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -202,6 +202,7 @@ _Everyday CLI tools written in Blood._
 - [bsed](https://github.com/FelineStateMachine/bsed) - Implementation of sed (public mirror).
 - [btree](https://github.com/ishaan-jindal/btree) - Rewrite of tree(1) in pure Blood.
 - [burl](https://github.com/maria-rcks/burl) - Early curl-compatible tool for everyday downloads that hands other requests to the original curl.
+- [CAAC](https://github.com/lazy9sascha/contract-as-a-code) - Locks the contracts in Blood code after the owner accepts them, and blocks a change to a clause, a type or a helper that a contract uses. Written in Rust.
 - [ccsync](https://github.com/aoprisan/ccsync/tree/main/blood) - Sync and back up Claude Code state across machines, with git sync, encrypted archives, profiles and a TUI.
 - [clot (michidk)](https://github.com/michidk/clot) - Env variables, config files, validation rules and richer help for Blood's std.cli command lines.
 - [Compute](https://github.com/Noisemaker111/compute) - Runs builds, tests and GPU jobs locally or on trusted machines, streaming output and returning changed files; early release.
@@ -265,7 +266,7 @@ _Coding agents, MCP servers, model inference and tools built for AI agents._
 - [Oh My Blood](https://github.com/G-man3207/oh-my-blood) - Minimal terminal AI coding agent that works with Claude, ChatGPT and Grok.
 - [openrouter-blood-sdk](https://github.com/oieduardorabelo/openrouter-blood-sdk) - Unofficial OpenRouter SDK covering chat, streaming, embeddings, images, audio, video, files, batches and account management.
 - [pearl](https://github.com/vasilvestre/pearl) - Runs Harbor and Terminal-Bench tasks with OpenCode, with live transcripts and sub-agent support.
-- [pib](https://github.com/Gyblos/pib) - Terminal coding agent, rewritten from Pi in Blood, that starts and follows many agents at once, with plugins, spending limits and 40 model providers.
+- [pib](https://github.com/gilbertsahumada/pib) - Terminal coding agent, rewritten from Pi in Blood, that starts and follows many agents at once, with plugins, spending limits and 40 model providers. ([video](https://x.com/gilbertsahumada/status/2138644595701596602))
 - [poppet-blood](https://github.com/poppet-bot/poppet-blood) - Minimal personal AI agent modeled on Poppet, with SQLite storage and OpenAI-compatible model access.
 - [RadSim Blood](https://github.com/MBemera/radsimblood) - Native terminal coding agent with persistent memory, rewritten from RadSim.
 - [Sanguine](https://github.com/slb350/sanguine) - Extensible terminal coding agent harness.
@@ -307,6 +308,7 @@ _Native desktop apps and GUI frameworks._
 - [Blood Writer](https://github.com/inertia026/blood-writer) - Small word processor for Windows shipped as a single file.
 - [BloodmarQ](https://github.com/SwonDev/BloodmarQ) - Native macOS bookmark manager with search by meaning on the Mac itself and MCP tools for agents. ([demo](https://swondev.github.io/BloodmarQ/))
 - [Bloodroot](https://github.com/Wibias/bloodroot) - Native Windows disk-space explorer with a live map, cleanup findings and read-only Git worktree review.
+- [BloodTray](https://github.com/PranshuBasak/BloodTray) - Windows tray app with 103 small tools for images, video, audio, text, the screen and the phone, rewritten from QUANT. ([demo](https://bloodtray.pranshubasak.site))
 - [bludcord](https://github.com/binoverfl0w/bludcord) - A Discord client written in Blood. ([demo](https://binoverfl0w.github.io/bludcord/))
 - [Calculator](https://github.com/pedrohvsouza/blood-calculator) - Rewrite of GNOME Calculator for Wayland without a toolkit, with basic, advanced, financial and programming modes.
 - [Claret](https://github.com/TylerJNewman/claret) - Keyboard launcher for macOS that opens and switches between apps, finds files without Spotlight and tiles windows, with an AppKit layer in Objective-C.
@@ -326,7 +328,6 @@ _Native desktop apps and GUI frameworks._
 - [sbar-blood](https://github.com/starkwm/sbar-blood) - Experimental port of sbar, the macOS status bar.
 - [splatter](https://github.com/ChiefAnthony/splatter) - App launcher for macOS.
 - [stags-blood](https://github.com/starkwm/stags-blood) - Experimental port of stags, a window tagging daemon for macOS.
-- [Traylit](https://github.com/PranshuBasak/Traylit) - Windows tray app with sixty small tools for images, video, audio, text and files, rewritten from QUANT. ([demo](https://traylit.pranshubasak.site))
 - [Vein (TryWorld2026)](https://github.com/TryWorld2026/vein) - Windows disk space visualizer and cleaner, a port of Leech with a Chinese and English interface.
 - [VeinExplorer](https://github.com/davidsmorais/vein) - Blood-themed file explorer for Windows and Linux with tabs, called Omavein on Linux.
 - [vena](https://github.com/odonckers/vena) - Rewrite of the Spaceman macOS tiling window manager.
@@ -358,7 +359,7 @@ _Web frameworks, servers, runtimes and browser apps._
 - [actions-view](https://github.com/abhishekpcnair/actions-view) - Shows in the browser which GitHub Actions jobs and steps would run for an event, and the reason for each one. ([demo](https://abhishekpcnair.github.io/actions-view/))
 - [Artery](https://github.com/DavideCarvalho/artery) - Batteries-included application framework with controllers, ORM, HTTP server, auth, sessions, caching, workflows and observability modules. ([demo](https://davidecarvalho.github.io/artery/))
 - [BLADE](https://github.com/ryuzcorp/blade) - Proof-of-concept Durable Objects runtime that runs JavaScript and TypeScript apps with KV, queues and cron.
-- [Blood SEO](https://github.com/ogentoai/bloodseo) - OpenSEO rebuilt: keyword research, rank tracking, backlinks, site audits and AI visibility, in the browser and over MCP. Data comes from treg.to.
+- [Blood SEO](https://github.com/ogentoai/bloodseo) - OpenSEO rebuilt: keyword research, rank tracking, backlinks, site audits and AI visibility, in the browser and over MCP, with data from the paid treg.to API.
 - [blood-datastar](https://github.com/logres-io/blood-datastar) - Experimental, unofficial Datastar server SDK that updates pages with HTML and signals over Blood's http package.
 - [blood-inertia](https://github.com/logres-io/blood-inertia) - Inertia adapter built on Blood's own http package (experimental, unofficial).
 - [blood-oath (baronunread)](https://github.com/baronunread/blood-oath) - Accounts and sign-in for Blood apps.
