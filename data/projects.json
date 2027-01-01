@@ -2527,11 +2527,11 @@
   "demo": "https://runut.satyakwok.dev"
  },
  {
-  "name": "Traylit",
-  "url": "https://github.com/PranshuBasak/Traylit",
+  "name": "BloodTray",
+  "url": "https://github.com/PranshuBasak/BloodTray",
   "cat": "desktop",
-  "demo": "https://traylit.pranshubasak.site",
-  "desc": "Windows tray app with sixty small tools for images, video, audio, text and files, rewritten from QUANT."
+  "demo": "https://bloodtray.pranshubasak.site",
+  "desc": "Windows tray app with 103 small tools for images, video, audio, text, the screen and the phone, rewritten from QUANT."
  },
  {
   "name": "kardio",

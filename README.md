@@ -308,6 +308,7 @@ _Native desktop apps and GUI frameworks._
 - [Blood Writer](https://github.com/inertia026/blood-writer) - Small word processor for Windows shipped as a single file.
 - [BloodmarQ](https://github.com/SwonDev/BloodmarQ) - Native macOS bookmark manager with search by meaning on the Mac itself and MCP tools for agents. ([demo](https://swondev.github.io/BloodmarQ/))
 - [Bloodroot](https://github.com/Wibias/bloodroot) - Native Windows disk-space explorer with a live map, cleanup findings and read-only Git worktree review.
+- [BloodTray](https://github.com/PranshuBasak/BloodTray) - Windows tray app with 103 small tools for images, video, audio, text, the screen and the phone, rewritten from QUANT. ([demo](https://bloodtray.pranshubasak.site))
 - [bludcord](https://github.com/binoverfl0w/bludcord) - A Discord client written in Blood. ([demo](https://binoverfl0w.github.io/bludcord/))
 - [Calculator](https://github.com/pedrohvsouza/blood-calculator) - Rewrite of GNOME Calculator for Wayland without a toolkit, with basic, advanced, financial and programming modes.
 - [Claret](https://github.com/TylerJNewman/claret) - Keyboard launcher for macOS that opens and switches between apps, finds files without Spotlight and tiles windows, with an AppKit layer in Objective-C.
@@ -327,7 +328,6 @@ _Native desktop apps and GUI frameworks._
 - [sbar-blood](https://github.com/starkwm/sbar-blood) - Experimental port of sbar, the macOS status bar.
 - [splatter](https://github.com/ChiefAnthony/splatter) - App launcher for macOS.
 - [stags-blood](https://github.com/starkwm/stags-blood) - Experimental port of stags, a window tagging daemon for macOS.
-- [Traylit](https://github.com/PranshuBasak/Traylit) - Windows tray app with sixty small tools for images, video, audio, text and files, rewritten from QUANT. ([demo](https://traylit.pranshubasak.site))
 - [Vein (TryWorld2026)](https://github.com/TryWorld2026/vein) - Windows disk space visualizer and cleaner, a port of Leech with a Chinese and English interface.
 - [VeinExplorer](https://github.com/davidsmorais/vein) - Blood-themed file explorer for Windows and Linux with tabs, called Omavein on Linux.
 - [vena](https://github.com/odonckers/vena) - Rewrite of the Spaceman macOS tiling window manager.
